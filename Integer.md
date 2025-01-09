@@ -90,7 +90,7 @@ C 언어에서 정수형(Integer Type)은 정수 값을 저장하고 처리하�
 
 ### **2의 보수와 1의 보수 뎃셈 차이 (그림)**
 
-![[스크린샷(78).png|https://github.com/EE-sang-hyeok-yun/Data_structure_hyeok/blob/main/%5B20250103%5DData_Structure(Lecture2)/explanation/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7(78).png]]
+![스크린샷(78).png](https://github.com/EE-sang-hyeok-yun/Data_structure_hyeok/blob/main/%5B20250103%5DData_Structure(Lecture2)/explanation/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7(78).png)
 
 ## 4. 정수형 변수의 종류와 크기
 
