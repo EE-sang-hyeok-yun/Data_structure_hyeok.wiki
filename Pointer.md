@@ -1,13 +1,13 @@
 # 포인터
 
-[1. 포인터란](./explanation/PointerIntro.md)
+[1. 포인터란]
 
-[2. 메모리 주소](./explanation/Memory.md)
+[2. 메모리 주소]
 
-[3. 참조와 역참조](./explanation/RefDeref.md)
+[3. 참조와 역참조]
 
-[4. 포인터 연산](./explanation/PointerOp.md)
+[4. 포인터 연산]
 
-[5. 배열과 포인터](./explanation/Arrange.md)
+[5. 배열과 포인터]
 
-[6. 함수에서의 사용](./explanation/Function.md)
+[6. 함수에서의 사용]
