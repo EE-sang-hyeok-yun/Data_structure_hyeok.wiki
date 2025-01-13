@@ -1,4 +1,4 @@
-## 변수와 자료형
+## [[변수와 자료형|VariableDatatype]]
 
 - [[1. 변수와 상수|Variable]]
 
@@ -12,7 +12,7 @@
 
 - [[6. Overflow|Overflow]]
 
-## 포인터
+## [[포인터|Pointer]]
 
 - [[1. 포인터란|PointerIntro]]
 
@@ -36,7 +36,7 @@
 
 - [[11. const와 voltail|CstVtl]]
 
-## 구조체
+## [[구조체|Structure]]
 
 - [[1. 구조체란|StructIntro]]
 
