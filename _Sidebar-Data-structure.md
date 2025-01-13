@@ -1,3 +1,5 @@
+# [[자료 구조|Home]]
+
 ## [[변수와 자료형|VariableDatatype]]
 
 - [[1. 변수와 상수|Variable]]
