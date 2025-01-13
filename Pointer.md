@@ -11,3 +11,13 @@
 [[5. 배열과 포인터|Arrange]]
 
 [[6. 함수에서의 사용|Function]]
+
+[[7. 이중 포인터|DoublePointer]]
+
+[[8. 포인터 배열과 배열 포인터|PointArr]]
+
+[[9. 다차원 배열|MulArr]]
+
+[[10. 함수 포인터|FuncPtr]]
+
+[[11. const와 voltail|CstVtl]]
