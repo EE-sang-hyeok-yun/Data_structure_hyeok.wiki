@@ -52,7 +52,7 @@
 
 - [[6. typedef|Typedef]]
 
-# 동적 메모리
+## [[4. 동적 메모리|DynamicMemory]]
 
 - [[1. 동적 메모리 개념|DynIntro]]
 
