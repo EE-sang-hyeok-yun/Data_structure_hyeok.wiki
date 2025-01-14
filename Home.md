@@ -25,3 +25,5 @@
 [[2. 포인터|Pointer]]
 
 [[3. 구조체|Structure]]
+
+[[4. 동적 메모리|DynamicMemory]]
