@@ -20,10 +20,10 @@
 
 ## 정리한 내용
 
-[[1. 변수와 자료형|VariableDatatype]]
+### [[1. 변수와 자료형|VariableDatatype]]
 
-[[2. 포인터|Pointer]]
+### [[2. 포인터|Pointer]]
 
-[[3. 구조체|Structure]]
+### [[3. 구조체|Structure]]
 
-[[4. 동적 메모리|DynamicMemory]]
+### [[4. 동적 메모리|DynamicMemory]]
